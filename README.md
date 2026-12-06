@@ -25,6 +25,7 @@ Undergraduate researcher in Computer Science and Engineering at **BRAC Universit
 
 ### Projects
 - [FinAssist](https://github.com/sunayna-h/FinAssist2): full-stack personal-finance assistant (React, Node.js, Express, MongoDB)
+- [Employee Management System](https://github.com/sunayna-h/employee_management): team MERN project; I built the task and objective management module, where an AI model (Google Gemini) reads an uploaded project document and drafts tasks for a manager to review
 - Cycle-tracking web application (PHP, MySQL)
 
 ### Contact
