@@ -9,7 +9,7 @@ Undergraduate researcher in Computer Science and Engineering at **BRAC Universit
 - Computer vision and medical image analysis: encoder–decoder segmentation
 - Explainable AI: SHAP and ablation studies
 - Time-series and predictive modelling under distribution shift
-- Data analysis and AI for public health, animal welfare and social good
+- Data analysis and AI for public health, agriculture, animal welfare and social good
 
 ### Research
 - **Morphology-Aware Multi-Sensor Fusion for Fine-Scale Urban Land Surface Temperature Downscaling in a High-Density Megacity**: journal manuscript, second author (to be submitted to IEEE JSTARS). Twenty-one convolutional, transformer and classical models compared under a whole-date, leakage-audited protocol at an equal parameter budget; residual U-Net reaches 1.73 K RMSE at 30 m.
