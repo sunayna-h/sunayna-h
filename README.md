@@ -24,6 +24,7 @@ Undergraduate researcher in Computer Science and Engineering at **BRAC Universit
 **Other:** Git · Jupyter · LaTeX · Netlify
 
 ### Projects
+- [Polyp Segmentation with Calibrated Uncertainty](https://github.com/sunayna-h/polyp-segmentation-uncertainty): U-Net vs attention U-Net on colonoscopy images (Kvasir-SEG) at an equal parameter budget, with a split that keeps near-duplicate video frames together and Monte Carlo dropout uncertainty. Dice 0.82 on held-out images; pixel uncertainty detects segmentation errors with AUROC 0.90; temperature scaling more than halves calibration error. Attention gates did not help at this budget.
 - [FinAssist](https://github.com/sunayna-h/FinAssist2): full-stack personal-finance assistant (React, Node.js, Express, MongoDB)
 - [Employee Management System](https://github.com/sunayna-h/employee_management): team MERN project; I built the task and objective management module, where an AI model (Google Gemini) reads an uploaded project document and drafts tasks for a manager to review
 - Cycle-tracking web application (PHP, MySQL)
