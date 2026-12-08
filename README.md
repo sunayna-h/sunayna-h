@@ -21,7 +21,7 @@ Undergraduate researcher in Computer Science and Engineering at **BRAC Universit
 **Data and geospatial:** NumPy · pandas · xarray · rasterio · GDAL · Google Earth Engine · QGIS · ArcGIS  
 **Programming:** Python · C · C++ · Java · JavaScript · HTML · CSS · SQL (MySQL)  
 **Web:** React · Node.js · Express · MongoDB  
-**Other:** Git · Jupyter · LaTeX · Netlify
+**Other:** Git · Jupyter · LaTeX · Vercel
 
 ### Projects
 - [Polyp Segmentation with Calibrated Uncertainty](https://github.com/sunayna-h/polyp-segmentation-uncertainty): U-Net vs attention U-Net on colonoscopy images (Kvasir-SEG) at an equal parameter budget, with a split that keeps near-duplicate video frames together and Monte Carlo dropout uncertainty. Dice 0.82 on held-out images; pixel uncertainty detects segmentation errors with AUROC 0.90; temperature scaling more than halves calibration error. Attention gates did not help at this budget.
