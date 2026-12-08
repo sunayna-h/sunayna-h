@@ -30,4 +30,4 @@ Undergraduate researcher in Computer Science and Engineering at **BRAC Universit
 - Cycle-tracking web application (PHP, MySQL)
 
 ### Contact
-Portfolio: [sunayna-portfolio-five.vercel.app](https://sunayna-portfolio-five.vercel.app) · sunaynahaque2002@gmail.com · ORCID [0009-0008-9239-8525](https://orcid.org/0009-0008-9239-8525)
+Portfolio: [sunaynahaque-portfolio.vercel.app](https://sunaynahaque-portfolio.vercel.app) · sunaynahaque2002@gmail.com · ORCID [0009-0008-9239-8525](https://orcid.org/0009-0008-9239-8525)
